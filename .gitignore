@@ -14,3 +14,6 @@ __pycache__/
 # IDE
 .vscode/
 .idea/
+# Allure test reports
+allure-results/
+allure-report/
